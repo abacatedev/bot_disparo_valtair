@@ -1,0 +1,22 @@
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-17T20:27:35.335Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-17T20:27:35.337Z"}
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-17T20:32:16.298Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-17T20:32:16.300Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_5511984263599@c.us_3EB06C0EA5A2B8AB6F9ABA","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_5511984263599@c.us_3EB06C0EA5A2B8AB6F9ABA","status":"SENT","timestamp":"2025-04-17T20:34:29.773Z","to":"5511984263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_5565984263599@c.us_3EB0AFEF9D36772604A8B3","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_5565984263599@c.us_3EB0AFEF9D36772604A8B3","status":"SENT","timestamp":"2025-04-17T20:35:07.763Z","to":"5565984263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB02795CED2ED7DD30640","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB02795CED2ED7DD30640","status":"SENT","timestamp":"2025-04-17T20:35:35.206Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB02795CED2ED7DD30640","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB02795CED2ED7DD30640","status":"DELIVERED","timestamp":"2025-04-17T20:35:35.632Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB02795CED2ED7DD30640","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB02795CED2ED7DD30640","status":"READ","timestamp":"2025-04-17T20:35:51.044Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0C4718A33B3F10A698D","messageBody":"MANDE A MENSAGEM SEM O 9 QUE DEU CERTO","messageId":"true_556584263599@c.us_3EB0C4718A33B3F10A698D","status":"SENT","timestamp":"2025-04-17T20:36:48.732Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0C4718A33B3F10A698D","messageBody":"MANDE A MENSAGEM SEM O 9 QUE DEU CERTO","messageId":"true_556584263599@c.us_3EB0C4718A33B3F10A698D","status":"DELIVERED","timestamp":"2025-04-17T20:36:49.025Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0C4718A33B3F10A698D","messageBody":"MANDE A MENSAGEM SEM O 9 QUE DEU CERTO","messageId":"true_556584263599@c.us_3EB0C4718A33B3F10A698D","status":"READ","timestamp":"2025-04-17T20:37:16.986Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_6584263599@c.us_3EB09A1231515AECF7F802","messageBody":"pebinha","messageId":"true_6584263599@c.us_3EB09A1231515AECF7F802","status":"SENT","timestamp":"2025-04-17T20:38:44.139Z","to":"6584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_65984263599@c.us_3EB083E978B85E301A7FF7","messageBody":"foi a mensagem?","messageId":"true_65984263599@c.us_3EB083E978B85E301A7FF7","status":"SENT","timestamp":"2025-04-17T20:39:58.177Z","to":"65984263599@c.us"}
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-17T20:58:03.366Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-17T20:58:03.368Z"}
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-17T21:39:35.192Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-17T21:39:35.194Z"}
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-19T05:37:37.712Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-19T05:37:37.714Z"}
+{"level":"info","message":"Servidor de webhook rodando em http://localhost:5000","timestamp":"2025-04-19T23:49:52.270Z"}
+{"level":"info","message":"Abra http://localhost:5000 no navegador para visualizar os eventos","timestamp":"2025-04-19T23:49:52.272Z"}

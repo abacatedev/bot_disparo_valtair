@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 160 84% 39%; /* WhatsApp green #128C7E */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 164 95% 43%; /* WhatsApp light green #25D366 */
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 160 84% 39%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 3.9%;
+    --sidebar-border: 240 5.9% 90%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 160 84% 39%; /* WhatsApp green #128C7E */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 164 95% 43%; /* WhatsApp light green #25D366 */
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 160 84% 39%;
+    --sidebar-background: 240 10% 3.9%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Estilos personalizados para a sidebar no modo mobile */
+[data-sidebar="sidebar"] {
+  @apply bg-background;
+}
+
+.dark [data-sidebar="sidebar"] {
+  @apply bg-background;
+}
+
+/* Garantir que o SheetContent da sidebar tenha o fundo correto */
+.dark [data-mobile="true"].bg-sidebar {
+  background-color: hsl(var(--background));
+}
+
+[data-mobile="true"].bg-sidebar {
+  background-color: hsl(var(--background));
+}
+
+/* Estilos adicionais para evitar sobreposição */
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Ajustes para o menu da sidebar */
+[data-sidebar="menu-button"] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Garantir que o conteúdo principal não seja sobreposto pela sidebar */
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Ajustes para o header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}

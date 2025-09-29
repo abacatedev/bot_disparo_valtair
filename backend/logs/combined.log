@@ -1,0 +1,302 @@
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T20:24:53.288Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T20:24:57.917Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T20:32:10.011Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T20:32:15.598Z"}
+{"level":"info","message":"Webhook configurado no servidor principal","timestamp":"2025-04-17T20:57:56.834Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T20:57:56.837Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação e QR code","timestamp":"2025-04-17T20:57:56.838Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T20:57:56.838Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T20:58:02.505Z"}
+{"level":"info","message":"Webhook configurado no servidor principal","timestamp":"2025-04-17T21:01:18.358Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:01:18.362Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:01:18.362Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:01:18.362Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:01:18.362Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:01:23.751Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:05:06.749Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:05:06.751Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:05:06.751Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:05:06.752Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:05:12.170Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:05:55.149Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:05:55.151Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:05:55.151Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:05:55.152Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:06:00.350Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_5516584263599@c.us_3EB0F293E1853819789D34","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_5516584263599@c.us_3EB0F293E1853819789D34","status":"SENT","timestamp":"2025-04-17T21:06:58.775Z","to":"5516584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB06BDE32AEF310C26408","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB06BDE32AEF310C26408","status":"SENT","timestamp":"2025-04-17T21:07:37.576Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB06BDE32AEF310C26408","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB06BDE32AEF310C26408","status":"DELIVERED","timestamp":"2025-04-17T21:07:37.911Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB06BDE32AEF310C26408","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB06BDE32AEF310C26408","status":"READ","timestamp":"2025-04-17T21:08:01.056Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:33:33.290Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:33:33.291Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:33:33.292Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:33:33.292Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:33:59.053Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:33:59.054Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:33:59.055Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:33:59.055Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:34:04.241Z"}
+{"level":"info","message":"Webhook configurado no servidor principal","timestamp":"2025-04-17T21:34:54.939Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:34:54.942Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação e QR code","timestamp":"2025-04-17T21:34:54.942Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:34:54.942Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:35:00.270Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:35:20.597Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:35:20.599Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:35:20.599Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:35:20.600Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:35:25.730Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-17T21:38:33.118Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-17T21:38:33.119Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-17T21:38:33.120Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-17T21:38:33.120Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-17T21:38:38.411Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0227BB8415F1701C7ED","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0227BB8415F1701C7ED","status":"SENT","timestamp":"2025-04-17T21:39:12.510Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0227BB8415F1701C7ED","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0227BB8415F1701C7ED","status":"DELIVERED","timestamp":"2025-04-17T21:39:12.927Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0227BB8415F1701C7ED","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0227BB8415F1701C7ED","status":"READ","timestamp":"2025-04-17T21:41:07.307Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-19T05:37:28.269Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-19T05:37:28.272Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-19T05:37:28.272Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-19T05:37:28.272Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-19T05:37:35.617Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-19T05:43:46.257Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-19T05:43:46.259Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-19T05:43:46.260Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-19T05:43:46.260Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-19T05:43:50.958Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-19T05:52:05.788Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-19T05:52:05.790Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-19T05:52:05.791Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-19T05:52:05.791Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-19T05:52:05.791Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-19T05:52:12.820Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-19T23:49:44.337Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-19T23:49:44.345Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-19T23:49:44.346Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-19T23:49:44.346Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-19T23:49:44.346Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-19T23:49:52.769Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-19T23:59:10.477Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-19T23:59:10.480Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code","timestamp":"2025-04-19T23:59:10.481Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-19T23:59:10.481Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-19T23:59:10.481Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-19T23:59:17.762Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB07C2E806F406B33BA28","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB07C2E806F406B33BA28","status":"SENT","timestamp":"2025-04-20T00:04:15.722Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB07C2E806F406B33BA28","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB07C2E806F406B33BA28","status":"DELIVERED","timestamp":"2025-04-20T00:04:16.133Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB07C2E806F406B33BA28","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB07C2E806F406B33BA28","status":"READ","timestamp":"2025-04-20T00:04:31.272Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:26:02.923Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:26:02.926Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:26:02.926Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:26:02.927Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-20T00:26:02.927Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:26:02.927Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:27:20.777Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:27:20.779Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:27:20.779Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:27:20.780Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-20T00:27:20.780Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:27:20.780Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T00:27:25.127Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:29:30.876Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:29:30.878Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:29:30.878Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:29:30.879Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode-generator para gerar QR codes personalizados","timestamp":"2025-04-20T00:29:30.879Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:29:30.879Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T00:29:35.282Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:32:11.511Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:32:11.513Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:32:11.514Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:32:11.514Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:32:11.514Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T00:32:15.883Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:38:42.451Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:38:42.453Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:38:42.453Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:38:42.454Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:38:42.454Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T00:38:49.472Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T00:47:38.502Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T00:47:38.505Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T00:47:38.505Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T00:47:38.505Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T00:47:38.506Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T00:47:42.264Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T02:54:48.349Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T02:54:48.352Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T02:54:48.352Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T02:54:48.352Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T02:54:48.353Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T02:54:55.556Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T03:22:29.608Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T03:22:29.610Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T03:22:29.611Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T03:22:29.611Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T03:22:29.612Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T03:22:36.617Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745119455610: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T03:26:41.241Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745119455610: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T03:26:55.689Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745119455610: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T03:27:30.123Z"}
+{"level":"error","message":"Erro ao inicializar conexão main: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T03:28:45.999Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745119455610: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T03:30:05.984Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T03:45:59.147Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T03:45:59.148Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T03:45:59.148Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T03:45:59.148Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T03:45:59.149Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T03:46:06.529Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T03:56:14.816Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T03:56:14.817Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T03:56:14.817Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T03:56:14.818Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T03:56:14.818Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T03:58:55.906Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T03:58:55.907Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T03:58:55.908Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T03:58:55.908Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T03:58:55.908Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T03:59:00.426Z"}
+{"level":"info","message":"Inicializando conexão conn_1745121594564 para fornecer QR code","timestamp":"2025-04-20T04:00:13.212Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745121594564: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T04:01:46.173Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T04:04:07.485Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T04:04:07.485Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T04:04:07.486Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T04:04:07.486Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T04:04:07.486Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T04:04:11.974Z"}
+{"level":"info","message":"Inicializando conexão conn_1745121940508 para fornecer QR code","timestamp":"2025-04-20T04:05:45.726Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T04:06:10.115Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T04:06:10.116Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T04:06:10.116Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T04:06:10.116Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T04:06:10.117Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T04:06:14.428Z"}
+{"level":"info","message":"Inicializando conexão conn_1745121999999 para fornecer QR code","timestamp":"2025-04-20T04:06:44.297Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745121999999: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T04:06:56.344Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T04:07:17.925Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T04:07:17.926Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T04:07:17.926Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T04:07:17.926Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T04:07:17.926Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T04:07:22.266Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745122099584: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T04:09:38.323Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745122099584: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T04:09:40.961Z"}
+{"level":"error","message":"Erro ao inicializar conexão conn_1745122099584: Protocol error (Runtime.callFunctionOn): Target closed.","timestamp":"2025-04-20T04:09:44.788Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T04:15:46.036Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T04:15:46.037Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T04:15:46.037Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T04:15:46.038Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T04:15:46.038Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T04:43:38.264Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T04:43:38.264Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T04:43:38.265Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T04:43:38.265Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T04:43:38.265Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T04:43:56.124Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T05:16:27.167Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T05:16:27.167Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T05:16:27.168Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T05:16:27.168Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T05:16:27.168Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T05:16:34.585Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-04-20T16:33:28.676Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-04-20T16:33:28.677Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-04-20T16:33:28.677Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-04-20T16:33:28.677Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-04-20T16:33:28.677Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-04-20T16:33:37.349Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB08819990830B2D83370","messageBody":"bora","messageId":"true_556584263599@c.us_3EB08819990830B2D83370","status":"SENT","timestamp":"2025-04-20T16:42:59.016Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB08819990830B2D83370","messageBody":"bora","messageId":"true_556584263599@c.us_3EB08819990830B2D83370","status":"DELIVERED","timestamp":"2025-04-20T16:42:59.297Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB08819990830B2D83370","messageBody":"bora","messageId":"true_556584263599@c.us_3EB08819990830B2D83370","status":"READ","timestamp":"2025-04-20T16:43:33.038Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB03DE9AB53893B0B3415","messageBody":"foi agora?","messageId":"true_556584263599@c.us_3EB03DE9AB53893B0B3415","status":"SENT","timestamp":"2025-04-20T16:50:31.568Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB03DE9AB53893B0B3415","messageBody":"foi agora?","messageId":"true_556584263599@c.us_3EB03DE9AB53893B0B3415","status":"DELIVERED","timestamp":"2025-04-20T16:50:31.966Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB03DE9AB53893B0B3415","messageBody":"foi agora?","messageId":"true_556584263599@c.us_3EB03DE9AB53893B0B3415","status":"READ","timestamp":"2025-04-20T16:51:03.370Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T03:50:54.785Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T03:50:54.785Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T03:50:54.786Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T03:50:54.786Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T03:50:54.786Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T03:50:59.657Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T03:57:08.462Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T03:57:08.463Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T03:57:08.463Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T03:57:08.464Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T03:57:08.464Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T03:57:13.639Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0997785E779650A5508","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0997785E779650A5508","status":"SENT","timestamp":"2025-09-29T03:58:09.002Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0997785E779650A5508","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0997785E779650A5508","status":"DELIVERED","timestamp":"2025-09-29T03:58:09.275Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0997785E779650A5508","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0997785E779650A5508","status":"READ","timestamp":"2025-09-29T03:58:15.355Z","to":"556584263599@c.us"}
+{"level":"info","message":"Iniciando disparo em massa para 3 destinatários","timestamp":"2025-09-29T03:59:11.179Z"}
+{"level":"info","message":"Disparo em massa concluído","timestamp":"2025-09-29T03:59:15.608Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB09289D0F16333EF6202","messageBody":"Foi zé?","messageId":"true_556584263599@c.us_3EB09289D0F16333EF6202","status":"SENT","timestamp":"2025-09-29T04:01:33.223Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB09289D0F16333EF6202","messageBody":"Foi zé?","messageId":"true_556584263599@c.us_3EB09289D0F16333EF6202","status":"DELIVERED","timestamp":"2025-09-29T04:01:33.492Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB09289D0F16333EF6202","messageBody":"Foi zé?","messageId":"true_556584263599@c.us_3EB09289D0F16333EF6202","status":"READ","timestamp":"2025-09-29T04:01:35.102Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:06:32.766Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:06:32.766Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:06:32.767Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:06:32.767Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:06:32.767Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:06:37.320Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:07:08.968Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:07:08.968Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:07:08.968Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:07:08.969Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:07:08.969Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:07:14.041Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:08:32.539Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:08:32.540Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:08:32.540Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:08:32.540Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:08:32.540Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:08:36.830Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:09:28.453Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:09:28.453Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:09:28.454Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:09:28.454Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:09:28.454Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:09:33.117Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:17:06.410Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:17:06.410Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:17:06.411Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:17:06.411Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:17:06.411Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:17:12.956Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:21:42.489Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:21:42.490Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:21:42.491Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:21:42.491Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:21:42.491Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:21:46.972Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:22:46.671Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:22:46.671Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:22:46.672Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:22:46.672Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:22:46.672Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:22:51.052Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0574D0597C6DD1091F9","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0574D0597C6DD1091F9","status":"SENT","timestamp":"2025-09-29T04:23:11.141Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0574D0597C6DD1091F9","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0574D0597C6DD1091F9","status":"DELIVERED","timestamp":"2025-09-29T04:23:11.404Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0574D0597C6DD1091F9","messageBody":"Olá, esta é uma mensagem de teste!","messageId":"true_556584263599@c.us_3EB0574D0597C6DD1091F9","status":"READ","timestamp":"2025-09-29T04:23:16.869Z","to":"556584263599@c.us"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:23:59.808Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:23:59.808Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:23:59.809Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:23:59.809Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:23:59.809Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:24:04.495Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:24:33.167Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:24:33.168Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:24:33.168Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:24:33.168Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:24:33.168Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:24:37.670Z"}
+{"level":"info","message":"Iniciando disparo em massa para 3 destinatários","timestamp":"2025-09-29T04:25:18.281Z"}
+{"level":"info","message":"Disparo em massa concluído","timestamp":"2025-09-29T04:25:21.589Z"}
+{"level":"info","message":"Servidor rodando na porta 3000","timestamp":"2025-09-29T04:30:47.869Z"}
+{"level":"info","message":"Acesse http://localhost:3000/api-docs para a documentação da API","timestamp":"2025-09-29T04:30:47.870Z"}
+{"level":"info","message":"Acesse http://localhost:3000/qrcode para escanear o QR code do WhatsApp","timestamp":"2025-09-29T04:30:47.870Z"}
+{"level":"info","message":"Acesse http://localhost:3000/whatsapp-qr para a nova interface de QR code","timestamp":"2025-09-29T04:30:47.870Z"}
+{"level":"info","message":"Acesse http://localhost:3000/webhook-events para visualizar os eventos de webhook","timestamp":"2025-09-29T04:30:47.871Z"}
+{"level":"info","message":"Cliente WhatsApp inicializado com sucesso","timestamp":"2025-09-29T04:30:52.499Z"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0941F1D7570252BBCF5","messageBody":"Foi sozinho","messageId":"true_556584263599@c.us_3EB0941F1D7570252BBCF5","status":"SENT","timestamp":"2025-09-29T04:47:03.726Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0941F1D7570252BBCF5","messageBody":"Foi sozinho","messageId":"true_556584263599@c.us_3EB0941F1D7570252BBCF5","status":"DELIVERED","timestamp":"2025-09-29T04:47:03.998Z","to":"556584263599@c.us"}
+{"level":"info","message":"Webhook recebido para mensagem true_556584263599@c.us_3EB0941F1D7570252BBCF5","messageBody":"Foi sozinho","messageId":"true_556584263599@c.us_3EB0941F1D7570252BBCF5","status":"READ","timestamp":"2025-09-29T04:47:07.304Z","to":"556584263599@c.us"}
